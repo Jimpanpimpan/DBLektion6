@@ -39,8 +39,7 @@ class UserSeedingService():
 
             Hint: use the debugger on row 43
             """
-            x = session.scalar(select(func.count(User.id)))
-            if session.scalar(select(func.count(User.id))) == 0:
+            if session.scalar(select(func.count(User.id))) != 0:
                 return
             session.add_all(users)
             session.commit()

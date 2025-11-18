@@ -8,6 +8,7 @@ def print_menu():
     print("3. Search users by first name")
     print("4. Count total number of users")
     print("5. List users sorted by last name")
+    # Add more if needed. See more questions below.
     print("0. Exit")
 
 
@@ -39,6 +40,13 @@ def menu():
             # 5. Sorted by last name
             elif choice == "5":
                 pass
+
+            # Extra questions?
+            # 6. List users from a specific city
+            # 7. Count users per country. The country should be a menu input
+            # 8. List users whose first name starts with a specific letter
+            # 9. Get all users whose first name is "Andrea". Give me the columns first_name and last_name only
+            # 10. Show the count of all distinct last names
 
             # 0. Exit
             elif choice == "0":
