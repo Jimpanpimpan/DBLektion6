@@ -20,7 +20,8 @@ def menu():
 
             # 1. List first 10
             if choice == "1":
-                first_ten = session.query(User).limit(10)
+                # This is wrong
+                first_ten = session.query(User)
                 print(first_ten)
 
             # 2. Find by ID
