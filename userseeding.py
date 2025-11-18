@@ -33,12 +33,6 @@ class UserSeedingService():
             users.append(user)
 
         with Session(engine) as session:
-            """
-            There is an error with the seeding logic. 
-            It should only seed users if the table is empty
-
-            Hint: use the debugger on row 43
-            """
             if session.scalar(select(func.count(User.id))) != 0:
                 return
             session.add_all(users)
